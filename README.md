@@ -1,2 +1,0 @@
-# HelloKittySite
-Учебный проект
